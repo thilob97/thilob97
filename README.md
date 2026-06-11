@@ -4,22 +4,21 @@
 
 ## 👋 Hey, I'm Thilo!
 
-I'm a 28-year-old 🧙 **Data Engineer** based in 🇩🇪 Germany. Originally trained as a 🤖 **Mechatronics Engineer**, now specializing in scalable backends, data pipelines, and exploring VR & AI.
+I'm a 28-year-old AI Solutions Architect & Data Engineer based in 🇩🇪 Germany. Originally trained as a Mechatronics Engineer, I now design scalable AI solutions, backend systems, data pipelines, and explore VR, FPV & 3D technologies.
 
 ## 🎯 What Drives Me
 
 - 🚀 Developing scalable backend solutions and efficient data workflows
 - 🤖 Deep diving into **Large Language Models (LLMs)** and AI-driven systems
-- 🛠️ Innovating with **Virtual Reality** and **3D Modeling**
 
 ## 🌟 Currently Working On
 
-- 👓 [**Private VR Training App**](https://slickcomm.de/): Transforming vocational training with immersive VR.
+
 
 ## 🛠️ Tech Stack
 
 ### 📚 Programming Languages  
-🐹 **Golang** | 🌐 **Node.js** | 💻 **C#** | 🐍 **Python** | 📊 **SQL**
+🐍 **Python** | 🌐 **Node.js** | 💻 **C#** | 🐹 **Golang**  | 📊 **SQL**
 
 ### ☁️ Cloud & Backend  
 ☁️ **AWS** | ☁️ **Azure** | 🔥 **Firebase**
@@ -37,6 +36,8 @@ I'm a 28-year-old 🧙 **Data Engineer** based in 🇩🇪 Germany. Originally t
 
 - 🖨️ **3D Printing**: Creating and experimenting with functional designs.
   - **Printers:** Bambulab A1 & A1 Mini, Artillery Genius, Flsun Q5
+- 🚁 FPV Drones: Learning to fly, build, tune, and repair small FPV drones.
+  - Gear: Meteor75 Pro, BabyApe 2, HDZero Box Pro, RadioMaster Pocket
 - 🥽 **Virtual Reality**: Pushing boundaries in immersive technologies.
 
 ## 📂 Featured Projects
@@ -49,6 +50,7 @@ I'm a 28-year-old 🧙 **Data Engineer** based in 🇩🇪 Germany. Originally t
 - 🧠 [**CAD-CHAT**](https://cad-ch.at): AI-powered tool to generate CAD drawings from text descriptions.  
   - [Backend](https://github.com/SlickComm/AI-Architect_Backend) | [Frontend](https://github.com/SlickComm/AI-Architect_Frontend)
 - 🏡 **Smart Home Automation**: Custom automation using LOGO! and Raspberry Pi.
+- 👓 [**Private VR Training App**](https://slickcomm.de/): Transforming vocational training with immersive VR.
 - 📱 [**Gastronomy App**](https://echt-gastropartner.de/app/): Revolutionizing the gastronomy industry at ECHT Gastropartner.
 - ⌨️ **Wireless 3x5+3 Split Mechanical Keyboard**: Fully customized ergonomic wireless keyboard.
 
