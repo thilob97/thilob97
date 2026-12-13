@@ -1,10 +1,10 @@
-![header](header.jpg)
+<p align="center"><a href="https://elric.dev"><img src="assets/elric-banner.png" alt="ELRIC · Melniboné Protocol · AI Solutions Architect, homelab keeper, FPV pilot · elric.dev" width="100%"></a></p>
 
 ---
 
-## 👋 Hey, I'm Thilo!
+## 👋 Hey, I'm Thilo, aka Elric!
 
-I'm a 28-year-old AI Solutions Architect & Data Engineer based in 🇩🇪 Germany. Originally trained as a Mechatronics Engineer, I now design scalable AI solutions, backend systems, data pipelines, and explore VR, FPV & 3D technologies.
+I'm a 28-year-old AI Solutions Architect & Data Engineer based in 🇩🇪 Germany. My corner of the web is the pixel-art station [**elric.dev**](https://elric.dev). Originally trained as a Mechatronics Engineer, I now design scalable AI solutions, backend systems, data pipelines, and explore VR, FPV & 3D technologies.
 
 ## 🎯 What Drives Me
 
@@ -13,6 +13,11 @@ I'm a 28-year-old AI Solutions Architect & Data Engineer based in 🇩🇪 Germa
 
 ## 🌟 Currently Working On
 
+| | Project | What it does |
+| --- | --- | --- |
+| <img src="assets/elric-icon.png" width="48" alt="elric.dev icon: black hole"> | [**elric.dev**](https://elric.dev) | My sci-fi pixel-art landing page, built by hand with a tiny canvas pixel engine. |
+| <img src="assets/heddle-icon.png" width="48" alt="heddle icon: teal planet with moons"> | [**heddle**](https://github.com/thilob97/heddle) | A ticket system for agentic work: one sentence in, an orchestrator hands it to agents, they build and verify, a human accepts. |
+| <img src="assets/weft-icon.png" width="48" alt="weft icon: pink planet with ring"> | [**weft**](https://github.com/thilob97/weft) | A small Docker container that moves finished downloads into a tidy Jellyfin library. |
 
 
 ## 🛠️ Tech Stack
@@ -56,10 +61,11 @@ I'm a 28-year-old AI Solutions Architect & Data Engineer based in 🇩🇪 Germa
 
 ## 📬 Contact
 
+- 🌐 [elric.dev](https://elric.dev)
 - ✉️ [thilo.b@rth.pm](mailto:thilo.b@rth.pm)
 - 🔗 [LinkedIn](https://www.linkedin.com/in/thilo-barth-b8b450201/)
 - 🐦 [X](https://x.com/theEl_ric)
 
 ---
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thilob97&show_icons=true&theme=vue)](https://github.com/thilob97) [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thilob97&layout=compact&theme=vue)](https://github.com/thilob97)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=thilob97&show_icons=true&bg_color=0b1a24&title_color=ff6b4a&text_color=ffffff&icon_color=4fcfa0&border_color=2d5068)](https://github.com/thilob97) [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thilob97&layout=compact&bg_color=0b1a24&title_color=ff6b4a&text_color=ffffff&border_color=2d5068)](https://github.com/thilob97)
